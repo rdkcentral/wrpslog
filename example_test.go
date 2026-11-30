@@ -8,8 +8,8 @@ import (
 	"log/slog"
 	"os"
 
+	"github.com/rdkcentral/wrpslog"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrpslog"
 )
 
 func Example() {
