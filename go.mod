@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrpslog
+module github.com/rdkcentral/wrpslog
 
 go 1.26.5
 
