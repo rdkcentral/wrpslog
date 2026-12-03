@@ -7,7 +7,7 @@ import (
 	"encoding/base64"
 	"log/slog"
 
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 // Field name constants matching WRP message JSON tags.
